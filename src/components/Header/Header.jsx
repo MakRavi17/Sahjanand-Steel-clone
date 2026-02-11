@@ -29,7 +29,7 @@ const Header = () => {
 
       <div className="header-right">
         <div className="phone-number">
-          <span>📞 +91 99240 47013</span>
+          <a href="tel:+919924047013" className="nav-link">📞 +91 99240 47013</a>
         </div>
         <Link to="/contact" className="quote-btn">
           Get Quote
